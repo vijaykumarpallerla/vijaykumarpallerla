@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **vijaykumarpallerla/vijaykumarpallerla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 # Hi there, I'm Pallerla Vijay Kumar! 👋
 
@@ -28,5 +27,5 @@ I am a results-driven Software Engineer with hands-on experience in AI/ML integr
 
 ### 📫 Let's Connect
 *   **Email:** vijayypallerla@gmail.com
-*   **LinkedIn:** [Pallerla Vijay Kumar](https://www.linkedin.com/in/pallerla-vijay-kumar)
+*   **LinkedIn:** https://www.linkedin.com/in/pallerla-vijay-kumar
 *   **Location:** Hyderabad, Telangana
