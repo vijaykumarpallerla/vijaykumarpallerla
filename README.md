@@ -1,6 +1,6 @@
 # Hi there, I'm Pallerla Vijay Kumar! 👋
 
-**Software Engineer | Python Developer | AI & Automation Enthusiast**
+**Software Engineer | Python, GenAI & Automation | DSA & Problem Solving | Philomath**
 
 I am a results-driven Software Engineer with hands-on experience in AI/ML integration, backend development, and intelligent automation systems. I specialize in building scalable RESTful APIs, NLP pipelines, and LLM-powered applications to automate complex workflows and deliver production-ready software. I am currently completing my B.Tech in Electrical and Electronics Engineering at Vaageswari College of Engineering.
 
